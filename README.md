@@ -24,6 +24,7 @@ status: draft
 ### 3.2 Approval and Screening
 - [3.2.1 Endorse Grant Application](use-cases/3.2.1-endorse-grant-application.md)
 - [3.2.2 Verify Eligibility and Completeness](use-cases/3.2.2-verify-eligibility-and-completeness.md)
+- [3.2.3 Request Application Corrections](use-cases/3.2.3-request-application-corrections.md)
 
 ### 3.3 Committee Review
 
