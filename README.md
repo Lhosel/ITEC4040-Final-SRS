@@ -1,0 +1,37 @@
+---
+status: draft
+---
+
+# SNU Research Grant Management System
+
+## Software Requirements Specification
+
+## 1. Introduction
+
+## 2. Overall Description
+
+## 3. System Features
+
+### 3.0 Overview
+
+### 3.1 Grant Call and Applications
+- [3.1.1 Open Grant Call](use-cases/3.1.1-open-grant-call.md)
+- [3.1.2 Submit Grant Applicaiton](use-cases/3.1.2-submit-grant-application.md)
+- [3.1.3 View Grant Application and Status](use-cases/3.1.3-view-grant-application-and-status.md)
+- [3.1.4 Edit Grant Application](use-cases/3.1.4-edit-grant-application.md)
+- [3.1.5 Withdraw Grant Application](use-cases/3.1.5-withdraw-grant-application.md)
+
+### 3.2 Approval and Screening
+- [3.2.1 Endorse Grant Application](use-cases/3.2.1-endorse-grant-application.md)
+
+### 3.3 Committee Review
+
+### 3.4 Decisions and Follow-up
+
+## 4. Data Requirements
+
+## 5. External Interface Requirements
+
+## 6. Quality Attributes
+
+## Appendices
