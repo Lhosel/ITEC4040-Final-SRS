@@ -13,6 +13,7 @@ status: draft
 ## 3. System Features
 
 ### 3.0 Overview
+SNU Research Grant Management System supports four areas: grant calls and applications, approval and screening, committee review, decisions and follow-up. The diagram groups the use cases by the areas. Each line connects an actor to the use case they participate in.
 
 ### 3.1 Grant Call and Applications
 - [3.1.1 Open Grant Call](use-cases/3.1.1-open-grant-call.md)
