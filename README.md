@@ -35,6 +35,7 @@ status: draft
 - [3.4.1 Record Funding Decisions](use-cases/3.4.1-record-funding-decisions.md)
 - [3.4.2 Prepare, Sign and Send Decision Letters](use-cases/3.4.2-prepare-sign-and-send-decision-letters.md)
 - [3.4.3 Send Approved Award Details to Accounting](use-cases/3.4.3-send-approved-award-details-to-accounting.md)
+- [3.4.4 Generate Grant Reports](use-cases/3.4.4-generate-grant-reports.md)
 
 ## 4. Data Requirements
 
