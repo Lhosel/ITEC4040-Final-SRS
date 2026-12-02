@@ -28,6 +28,7 @@ status: draft
 
 ### 3.3 Committee Review
 - [3.3.1 Distribute Eligible Applications for Secure Review](use-cases/3.3.1-distribute-eligible-applications-for-secure-review.md)
+- [3.3.2 Review Assigned Application](use-cases/3.3.2-review-assigned-application.md)
 
 ### 3.4 Decisions and Follow-up
 
