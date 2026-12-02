@@ -32,6 +32,7 @@ status: draft
 - [3.3.3 Record Scores and Comments](use-cases/3.3.3-record-scores-and-comments.md)
 
 ### 3.4 Decisions and Follow-up
+- [3.4.1 Record Funding Decisions](use-cases/3.4.1-record-funding-decisions.md)
 
 ## 4. Data Requirements
 
