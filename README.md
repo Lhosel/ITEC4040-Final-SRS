@@ -154,3 +154,4 @@ Interoperability is covered in 5.2 Software Interfaces and is not repeated here.
 
 ## Appendices
 - [Appendix - Glossary](appendices/glossary.md)
+- [Appendix - Business Rules](appendices/business-rules.md)
