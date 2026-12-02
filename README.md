@@ -115,3 +115,4 @@ flowchart LR
 ## 6. Quality Attributes
 
 ## Appendices
+- [Appendix - Glossary](appendices/glossary.md)
