@@ -109,6 +109,9 @@ flowchart LR
 - [3.4.4 Generate Grant Reports](use-cases/3.4.4-generate-grant-reports.md)
 
 ## 4. Data Requirements
+- [4.1 Entity Relationship Diagram](data-requirements/4.1-er-diagram.md)
+- [4.2 Data Dictionary](data-requirements/4.2-data-dictionary.md)
+- [4.3 Data Acquisition, Integrity, Retention and Disposal](data-requirements/4.3-acquisition-integrity-retention-disposal.md)
 
 ## 5. External Interface Requirements
 ### 5.1 User Interfaces
