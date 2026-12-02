@@ -170,3 +170,13 @@ Interoperability is covered in 5.2 Software Interfaces and is not repeated here.
 - [Business Rules](appendices/business-rules.md)
 - [Domain Evidence](appendices/domain-evidence.md)
 - [Data Dictionary](appendices/data-dictionary.md)
+
+## Changes Since Inspected Draft
+Issue numbers refer to inspection feedback group received. Section numbers refer to the final SRS of our group.
+- **Issue 1 - Project Scope:** Section 1.3 now includes link to our Vision and Scope presentation video.
+- **Issues 5, 6, and 9 - Corrections and application status:** Overview diagram in Section 3.0 includes **Request Application Corrections**. Sections 3.2.3 and 3.1.4 explains how an application moves from **Corrections Requested** back to **Submitted** after successful resubmission. If resubmission fails, previous submission and status are kept.
+- **Issue 17 - End of the Grant Cycle:** Section 4.3 now states the proposed event that starts the three-year retention period: final decisions have been communicated to applicants and Accounting has been notified of approved awards. We labelled it under assumption since stakeholder evidence establishes the retention period but leaves the start date open.
+- **Issue 18 - Interface Outages:** Section 5.2 now describes what happens when university services are unavailable. For example if SIS does not respond, system denies student committee access for that sign-in and notifies Research Officer.
+- **Issue 23 - Repeat Awards:** Section 4.3 records our interpretation of BR-5: "same grant" refers to the same grant program, and the two-year interval is measured between award dates. Both details are marked as assumptions.
+
+For the complete final SRS, we added data model in Section 4.1 and data dictionary in Appendix. We also expanded Section 3.3 and 3.4 to cover committee review, scoring, funding decisions, decision letters, the Accounting hand-off, and reporting. Evidence references in each use case explain why it was included.
