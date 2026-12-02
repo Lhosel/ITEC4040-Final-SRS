@@ -33,6 +33,7 @@ status: draft
 
 ### 3.4 Decisions and Follow-up
 - [3.4.1 Record Funding Decisions](use-cases/3.4.1-record-funding-decisions.md)
+- [3.4.2 Prepare, Sign and Send Decision Letters](use-cases/3.4.2-prepare-sign-and-send-decision-letters.md)
 
 ## 4. Data Requirements
 
