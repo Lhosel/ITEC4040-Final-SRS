@@ -153,6 +153,7 @@ N/A. RGMS controls no physical device, and its failure cannot cause physical har
 Interoperability is covered in 5.2 Software Interfaces and is not repeated here.
 
 ## Appendices
-- [Appendix - Glossary](appendices/glossary.md)
-- [Appendix - Business Rules](appendices/business-rules.md)
-- [Appendix - Domain Evidence](appendices/domain-evidence.md)
+- [Glossary](appendices/glossary.md)
+- [Business Rules](appendices/business-rules.md)
+- [Domain Evidence](appendices/domain-evidence.md)
+- [Data Dictionary](appendices/data-dictionary.md)
