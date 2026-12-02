@@ -97,7 +97,7 @@ flowchart LR
 
 ### 3.1 Grant Call and Applications
 - [3.1.1 Open Grant Call](use-cases/3.1.1-open-grant-call.md)
-- [3.1.2 Submit Grant Applicaiton](use-cases/3.1.2-submit-grant-application.md)
+- [3.1.2 Submit Grant Application](use-cases/3.1.2-submit-grant-application.md)
 - [3.1.3 View Grant Application and Status](use-cases/3.1.3-view-grant-application-and-status.md)
 - [3.1.4 Edit Grant Application](use-cases/3.1.4-edit-grant-application.md)
 - [3.1.5 Withdraw Grant Application](use-cases/3.1.5-withdraw-grant-application.md)
