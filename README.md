@@ -111,8 +111,46 @@ flowchart LR
 ## 4. Data Requirements
 
 ## 5. External Interface Requirements
+### 5.1 User Interfaces
+- [5.1 User Interfaces](external-interfaces/5.1-user-interfaces.md)
+
+### 5.2 Software Interfaces
+- [5.2 Software Interfaces](external-interfaces/5.2-software-interfaces.md): Keycloak, HR, SIS and the Accounting award notice
+
+### 5.3 Hardware Interfaces
+N/A. RGMS runs in a standard web browser and uses no specialized hardware.
+
+### 5.4 Communication Interfaces
+- [5.4 Communication Interfaces](external-interfaces/5.4-communication-interfaces.md): HTTPS, email notifications and time synchronization
 
 ## 6. Quality Attributes
+Quality requirements are tied to specific features and use cases, and each has a measurable fit criterion. Figures marked *proposed target* are still to be validated with SNU IT.
+
+### 6.1 Usability
+- [6.1 Usability](quality-attributes/6.1-usability.md)
+
+### 6.2 Performance
+- [6.2 Performance](quality-attributes/6.2-performance.md)
+
+### 6.3 Security
+- [6.3 Security](quality-attributes/6.3-security.md): includes the role-based CRUD matrix
+
+### 6.4 Safety
+N/A. RGMS controls no physical device, and its failure cannot cause physical harm.
+
+### 6.5 Availability
+- [6.5 Availability](quality-attributes/6.5-availability.md)
+
+### 6.6 Integrity
+- [6.6 Integrity](quality-attributes/6.6-integrity.md)
+
+### 6.7 Robustness
+- [6.7 Robustness](quality-attributes/6.7-robustness.md)
+
+### 6.8 Reliability
+- [6.8 Reliability](quality-attributes/6.8-reliability.md)
+
+Interoperability is covered in 5.2 Software Interfaces and is not repeated here.
 
 ## Appendices
 - [Appendix - Glossary](appendices/glossary.md)
