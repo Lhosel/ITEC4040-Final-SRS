@@ -15,6 +15,76 @@ status: draft
 ### 3.0 Overview
 SNU Research Grant Management System supports four areas: grant calls and applications, approval and screening, committee review, decisions and follow-up. The diagram groups the use cases by the areas. Each line connects an actor to the use case they participate in.
 
+```mermaid
+flowchart LR
+    FA["Faculty Applicant"];
+    RO["Research Officer"];
+    DC["Department Chair"];
+    CORM["Committee on Research Member"];
+    VM["Voting Committee on Research Member"];
+    COR["Committee on Research"];
+    CORC["Committee on Research Chair"];
+    DEAN["Dean"];
+    ACC["Accounting"];
+
+    subgraph SNU["SNU Research Grant Management System"]
+        subgraph S31["3.1 Grant Call and Applications"]
+            U311(["3.1.1 Open Grant Call"]);
+            U312(["3.1.2 Submit Grant Application"]);
+            U313(["3.1.3 View Grant Application and Status"]);
+            U314(["3.1.4 Edit Grant Application"]);
+            U315(["3.1.5 Withdraw Grant Application"]);
+        end
+
+        subgraph S32["3.2 Approval and Screening"]
+            U321(["3.2.1 Endorse Grant Application"]);
+            U322(["3.2.2 Verify Eligibility and Completeness"]);
+            U323(["3.2.3 Request Application Corrections"]);
+        end
+
+        subgraph S33["3.3 Committee Review"]
+            U331(["3.3.1 Distribute Eligible Applications for Secure Review"]);
+            U332(["3.3.2 Review Assigned Application"]);
+            U333(["3.3.3 Record Scores and Comments"]);
+        end
+
+        subgraph S34["3.4 Decisions and Follow-up"]
+            U341(["3.4.1 Record Funding Decisions"]);
+            U342(["3.4.2 Prepare, Sign and Send Decision Letters"]);
+            U343(["3.4.3 Send Approved Award Details to Accounting"]);
+            U344(["3.4.4 Generate Grant Reports"]);
+        end
+    end
+
+    RO --- U311;
+    FA --- U312;
+    RO --- U312;
+    FA --- U313;
+    FA --- U314;
+    RO --- U314;
+    FA --- U315;
+
+    DC --- U321;
+    RO --- U322;
+    RO --- U323;
+    FA --- U323;
+
+    RO --- U331;
+    CORM --- U331;
+    CORM --- U332;
+    VM --- U333;
+
+    RO --- U341;
+    COR --- U341;
+    RO --- U342;
+    CORC --- U342;
+    DEAN --- U342;
+    FA --- U342;
+    RO --- U343;
+    ACC --- U343;
+    RO --- U344;
+```
+
 ### 3.1 Grant Call and Applications
 - [3.1.1 Open Grant Call](use-cases/3.1.1-open-grant-call.md)
 - [3.1.2 Submit Grant Applicaiton](use-cases/3.1.2-submit-grant-application.md)
