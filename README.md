@@ -96,6 +96,7 @@ flowchart LR
 ```
 
 ### 3.1 Grant Call and Applications
+Research Officer opens grant calls, and faculty applicants can submit, view, correct or withdraw applications.
 - [3.1.1 Open Grant Call](use-cases/3.1.1-open-grant-call.md)
 - [3.1.2 Submit Grant Application](use-cases/3.1.2-submit-grant-application.md)
 - [3.1.3 View Grant Application and Status](use-cases/3.1.3-view-grant-application-and-status.md)
@@ -103,16 +104,19 @@ flowchart LR
 - [3.1.5 Withdraw Grant Application](use-cases/3.1.5-withdraw-grant-application.md)
 
 ### 3.2 Approval and Screening
+Department Chair endorses applications, and Research officer checks eligibility and completeness and requests corrections when needed.
 - [3.2.1 Endorse Grant Application](use-cases/3.2.1-endorse-grant-application.md)
 - [3.2.2 Verify Eligibility and Completeness](use-cases/3.2.2-verify-eligibility-and-completeness.md)
 - [3.2.3 Request Application Corrections](use-cases/3.2.3-request-application-corrections.md)
 
 ### 3.3 Committee Review
+Research Officer releases eligible applications to committee, whose voting members review them and record scores and comments.
 - [3.3.1 Distribute Eligible Applications for Secure Review](use-cases/3.3.1-distribute-eligible-applications-for-secure-review.md)
 - [3.3.2 Review Assigned Application](use-cases/3.3.2-review-assigned-application.md)
 - [3.3.3 Record Scores and Comments](use-cases/3.3.3-record-scores-and-comments.md)
 
 ### 3.4 Decisions and Follow-up
+Research Officer records the committee's funding decisions, coordinates signed decision letters, sends approved award details to Accounting, and generates grant reports.
 - [3.4.1 Record Funding Decisions](use-cases/3.4.1-record-funding-decisions.md)
 - [3.4.2 Prepare, Sign and Send Decision Letters](use-cases/3.4.2-prepare-sign-and-send-decision-letters.md)
 - [3.4.3 Send Approved Award Details to Accounting](use-cases/3.4.3-send-approved-award-details-to-accounting.md)
