@@ -1,5 +1,5 @@
 ---
-status: draft
+status: final
 ---
 
 # SNU Research Grant Management System
